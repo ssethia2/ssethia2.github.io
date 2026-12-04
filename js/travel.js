@@ -51,6 +51,9 @@ const PLACES = [
 	{ name: 'Bratislava', country: 'Slovakia', coords: [17.108, 48.149] },
 
 	{ name: 'Cancún', country: 'Mexico', coords: [-86.852, 21.162] },
+
+	{ name: 'Cape Town', country: 'South Africa', region: 'Western Cape', coords: [18.424, -33.925] },
+	{ name: 'Knysna', country: 'South Africa', region: 'Western Cape', coords: [23.047, -34.036] },
 ];
 
 const STATES = [
